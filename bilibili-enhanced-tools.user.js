@@ -3,7 +3,7 @@
 // @namespace    https://github.com/bilibili-enhanced
 // @version      1.0.0
 // @description  B站增强工具：自动字幕（C键切换）+ 跳过片头片尾，统一配置面板
-// @author       Codex
+// @author       MIMO-2.5pro、codex and Alkaid  
 // @match        https://www.bilibili.com/video/*
 // @match        https://www.bilibili.com/list/*
 // @match        https://www.bilibili.com/bangumi/play/*
